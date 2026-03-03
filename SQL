@@ -32,8 +32,7 @@ Iron man' UNION SELECT 100,id,300,400,500,600,700 FROM movies -- -
 
 
 
-Iron man' UNION SELECT 100,id,title,release_year,genre,main_character 
-,imdb FROM movies -- -
+Iron man' UNION SELECT 100,id,title,release_year,genre,main_character,imdb FROM movies -- -
 
 
 
